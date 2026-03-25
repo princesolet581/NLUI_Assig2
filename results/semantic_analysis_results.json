@@ -1,0 +1,160 @@
+{
+  "nearest_neighbours": {
+    "research": {
+      "CBOW": [
+        [
+          "field",
+          0.9814
+        ],
+        [
+          "a",
+          0.9811
+        ],
+        [
+          "edition",
+          0.98
+        ],
+        [
+          "in",
+          0.9799
+        ],
+        [
+          "whileemployed",
+          0.9799
+        ]
+      ],
+      "Skip-gram": [
+        [
+          "recycling",
+          0.9992
+        ],
+        [
+          "preparation",
+          0.9992
+        ],
+        [
+          "nationals",
+          0.9992
+        ],
+        [
+          "long",
+          0.9992
+        ],
+        [
+          "iitj",
+          0.9992
+        ]
+      ]
+    },
+    "student": {
+      "CBOW": [
+        [
+          "a",
+          0.9955
+        ],
+        [
+          "grade",
+          0.995
+        ],
+        [
+          "edition",
+          0.9946
+        ],
+        [
+          "cate",
+          0.9945
+        ],
+        [
+          "he",
+          0.9939
+        ]
+      ],
+      "Skip-gram": [
+        [
+          "minutes",
+          0.9991
+        ],
+        [
+          "help",
+          0.9991
+        ],
+        [
+          "candidateswillneedtocompletequali",
+          0.9991
+        ],
+        [
+          "rstweekofthenextsemester",
+          0.9991
+        ],
+        [
+          "signature",
+          0.999
+        ]
+      ]
+    },
+    "phd": {
+      "CBOW": [
+        [
+          "degree",
+          0.9811
+        ],
+        [
+          "requirements",
+          0.9793
+        ],
+        [
+          "in",
+          0.9789
+        ],
+        [
+          "tech",
+          0.9781
+        ],
+        [
+          "master",
+          0.977
+        ]
+      ],
+      "Skip-gram": [
+        [
+          "<UNK>",
+          0.9993
+        ],
+        [
+          "whocompletesallthegraduationrequirementsspeci",
+          0.9992
+        ],
+        [
+          "rstweekofthenextsemester",
+          0.9992
+        ],
+        [
+          "nationals",
+          0.9992
+        ],
+        [
+          "program",
+          0.9992
+        ]
+      ]
+    },
+    "exam": {
+      "CBOW": [],
+      "Skip-gram": []
+    }
+  },
+  "analogies": {
+    "ug:btech::pg": {
+      "CBOW": [],
+      "Skip-gram": []
+    },
+    "exam:result::assignment": {
+      "CBOW": [],
+      "Skip-gram": []
+    },
+    "faculty:professor::student": {
+      "CBOW": [],
+      "Skip-gram": []
+    }
+  }
+}

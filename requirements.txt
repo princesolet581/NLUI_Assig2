@@ -1,0 +1,20 @@
+# CSL 7640 NLU Assignment 2 – Python dependencies
+# Install with: pip install -r requirements.txt
+
+# PDF parsing
+PyMuPDF>=1.23.0          # fitz – extract text from PDF files
+
+# NLP utilities
+nltk>=3.8.1              # tokenization, stopwords
+
+# Visualization
+matplotlib>=3.7.0        # plots, word cloud rendering
+wordcloud>=1.9.2         # Word Cloud generation
+scikit-learn>=1.3.0      # PCA and t-SNE for embedding projection
+
+# Deep learning
+torch>=2.0.0             # PyTorch – all neural network implementations
+numpy>=1.24.0            # numerical operations
+
+# Progress bars
+tqdm>=4.65.0             # training loop progress display
